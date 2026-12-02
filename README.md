@@ -1,43 +1,51 @@
 ### Juan Sebastián Ortiz Quintero
 
-**Mechatronics Engineer** (Universidad de Pamplona) · Cúcuta, Colombia · Remote
+**Ingeniero en Mecatrónica** (Universidad de Pamplona) · Cúcuta, Colombia · Remoto
 
-Software developer with more than 15 years in IT infrastructure: systems director, and infrastructure and network coordinator. I build full-stack web apps, gameplay systems in Godot, and automation for the infrastructure I run.
+Desarrollador full-stack y de datos con más de 9 años liderando infraestructura TI (director de sistemas, coordinador de infraestructura y redes). Construyo aplicaciones web con **Laravel, Angular y React**, pipelines de datos con **Python y SQL**, y automatización para la infraestructura que administro.
 
-*Ingeniero en Mecatrónica. Desarrollo web full-stack, sistemas de juego en Godot, infraestructura, redes, seguridad de la información y automatización industrial.*
-
----
-
-#### 🎮 Game development: Godot 4 · GDScript
-
-Three small games built around systems that interact and state you can verify. Each one has a headless test suite in CI, a debug overlay, and a `tasks/` folder of bug and feature challenges (brief, reference solution and acceptance criteria).
-
-| Project | What it shows |
-|---|---|
-| [**Signal Breach**](https://github.com/jsortizq/signal-breach) · [▶ play](https://jsortizq.itch.io/signal-breach) | Turn-based grid stealth: deterministic simulation, guard state machine, vision cones with line of sight, noise, undo via snapshots, an A* solver that proves each level can be beaten |
-| [**Overload Protocol**](https://github.com/jsortizq/overload-protocol) · [▶ play](https://jsortizq.itch.io/overload-protocol) | Real-time 2D arena shooter: fixed-tick reproducible simulation with replays, modular weapons as Resources, pooled swept-ray projectiles, a three-phase boss, soak testing with a bot |
-| [**Relay Station**](https://github.com/jsortizq/relay-station) · [▶ play](https://jsortizq.itch.io/relay-station) | Third-person 3D sandbox: power network graph, inventory & crafting with drag & drop, physics props, NavigationAgent3D drone, versioned save files |
-
-#### 🌐 Full-stack web
-
-| Project | Stack |
-|---|---|
-| [**InventarioPR**](https://github.com/jsortizq/inventario-pr) | Inventory and cash register for small retail: transactional sales, cash reconciliation, offline demo mode. Angular 21 · Laravel 11 · Sanctum · MySQL |
-| [**Industrias Ortiz**](https://github.com/jsortizq/jsortizq.github.io) | Company website, live at [jsortizq.github.io](https://jsortizq.github.io) |
-
-#### 🛠 Infrastructure, security & automation
-
-| Project | Topic |
-|---|---|
-| [politicas-iso27001-pyme](https://github.com/jsortizq/politicas-iso27001-pyme) | ISO/IEC 27001:2022 security policy templates for SMEs |
-| [inventario-red](https://github.com/jsortizq/inventario-red) | Network inventory in Python with Excel export, including industrial protocols |
-| [sqlserver-mantenimiento](https://github.com/jsortizq/sqlserver-mantenimiento) | SQL Server maintenance: indexes, statistics, CHECKDB, backups and a health report |
-| [respaldos-windows-server](https://github.com/jsortizq/respaldos-windows-server) | Automated Windows Server backups in PowerShell with rotation and email alerts |
+*Full-stack and data developer with 9+ years leading IT infrastructure. Laravel · Angular · React · Python · SQL Server · PostgreSQL · ISO/IEC 27001.*
 
 ---
 
-**Languages & frameworks:** JavaScript / TypeScript · React · Angular · Node.js · PHP / Laravel · PostgreSQL · SQL Server · REST APIs · Python · PowerShell · GDScript / Godot 4
+#### 🌐 Desarrollo web full-stack
 
-**Infrastructure:** Windows Server · Linux · networking & structured cabling · firewall & VPN · virtualization & backups · PLC (Siemens, Allen-Bradley, Schneider) · ISO/IEC 27001
+| Proyecto | Qué demuestra |
+|---|---|
+| [**InventarioPR**](https://github.com/jsortizq/inventario-pr) | Inventario y caja para tiendas: ventas transaccionales con bloqueo de fila, roles y permisos, anulación con auditoría, modo demo sin conexión. **16 pruebas de integración** y [especificación de requerimientos](https://github.com/jsortizq/inventario-pr/blob/main/docs/requerimientos.md) con historias de usuario y criterios de aceptación. · Laravel 11 · Sanctum · MySQL · Angular 21 |
+| [**politicas-iso27001-pyme**](https://github.com/jsortizq/politicas-iso27001-pyme) | Plataforma *compliance as code* multiempresa: API REST en Go, CLI de auditoría técnica, migraciones en PostgreSQL, panel en Next.js y políticas ISO/IEC 27001:2022 listas para PyMEs |
+| [**Industrias Ortiz**](https://github.com/jsortizq/jsortizq.github.io) | Sitio web de empresa con SEO local, en producción en [jsortizq.github.io](https://jsortizq.github.io) |
 
-**Contact:** jsortizq@gmail.com
+#### 📊 Ingeniería de datos
+
+| Proyecto | Qué demuestra |
+|---|---|
+| [**etl-ventas-tiendas**](https://github.com/jsortizq/etl-ventas-tiendas) · [▶ dashboard](https://jsortizq.github.io/etl-ventas-tiendas/) | Pipeline ETL en Python: 3 fuentes (POS, API, Excel), reglas de calidad trazables, modelo estrella, KPIs en SQL (SQLite y PostgreSQL), medidas DAX para Power BI y resumen ejecutivo con LLM |
+| [**sqlserver-mantenimiento**](https://github.com/jsortizq/sqlserver-mantenimiento) | T-SQL para índices, estadísticas, CHECKDB, respaldos FULL/DIFF/LOG y reporte de salud, incluso en SQL Server Express |
+
+#### 🛠 Infraestructura y automatización
+
+| Proyecto | Tema |
+|---|---|
+| [inventario-red](https://github.com/jsortizq/inventario-red) | Inventario de red en Python con exportación a Excel, incluidos protocolos industriales |
+| [respaldos-windows-server](https://github.com/jsortizq/respaldos-windows-server) | Respaldos automáticos de Windows Server en PowerShell, con rotación y alertas por correo |
+
+#### 🎮 Desarrollo de videojuegos: Godot 4 · GDScript
+
+Tres juegos pequeños construidos alrededor de sistemas que interactúan y de un estado verificable. Cada uno tiene pruebas *headless* en CI, un overlay de depuración y una carpeta `tasks/` con retos de bugs y features (enunciado, solución de referencia y criterios de aceptación).
+
+| Proyecto | Qué demuestra |
+|---|---|
+| [**Signal Breach**](https://github.com/jsortizq/signal-breach) · [▶ jugar](https://jsortizq.itch.io/signal-breach) | Sigilo por turnos: simulación determinística, máquina de estados de guardias, conos de visión, deshacer con snapshots y un solver A* que prueba que cada nivel se puede ganar |
+| [**Overload Protocol**](https://github.com/jsortizq/overload-protocol) · [▶ jugar](https://jsortizq.itch.io/overload-protocol) | Shooter de arena 2D en tiempo real: simulación de tick fijo con replays, armas modulares, proyectiles con pooling, jefe de tres fases y pruebas de resistencia con un bot |
+| [**Relay Station**](https://github.com/jsortizq/relay-station) · [▶ jugar](https://jsortizq.itch.io/relay-station) | Sandbox 3D en tercera persona: grafo de red eléctrica, inventario y crafteo con arrastrar y soltar, físicas, dron con NavigationAgent3D y partidas guardadas con versión |
+
+---
+
+**Lenguajes y frameworks:** PHP / Laravel · JavaScript / TypeScript · Angular · React · Node.js · Python (pandas) · SQL Server / T-SQL · PostgreSQL · MySQL · Go · PowerShell · GDScript
+
+**Datos:** ETL/ELT · modelado dimensional · KPIs · Power BI (DAX) · LLM
+
+**Infraestructura:** Windows Server · Active Directory · Linux · redes y firewall · virtualización y respaldos · Docker · GitHub Actions · PLC (Siemens, Allen-Bradley, Schneider) · ISO/IEC 27001
+
+**Contacto:** jsortizq@gmail.com · [LinkedIn](https://linkedin.com/in/ingjsortizq)
